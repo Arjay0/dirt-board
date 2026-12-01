@@ -1,6 +1,40 @@
 {
- "generated": "2026-11-30T17:20-08:00",
+ "generated": "2026-11-30T18:20-08:00",
  "areas": {
+  "carnegie": {
+   "notes": [
+    "State Parks: 4 of 14 closed today: West Black Bear (Trail Maintenance), East Black Bear (Trail Maintenance), Bunkhouse (Trail Maintenance), Kiln West (Trail Maintenance). Updated 11/24/26. https://ohv.parks.ca.gov/?page_id=1172"
+   ],
+   "closed": [],
+   "lo": 4.0,
+   "hi": 14.0,
+   "tuned": 0
+  },
+  "hollister": {
+   "notes": [
+    "State Parks: 2 of 3 closed today: Adobe Area (ALL, Rain, TBD), Renz Ranch (ALL, Rain, TBD). https://ohv.parks.ca.gov/?page_id=1179"
+   ],
+   "closed": [],
+   "lo": 4.0,
+   "hi": 14.0,
+   "tuned": 0
+  },
+  "metcalf": {
+   "notes": [
+    "No automatic closure check for Metcalf. Before you go, call the trail hotline, (408) 355-2200 then press 39, or look at the Facebook group: https://www.facebook.com/groups/metcalfmotorcyclepark/"
+   ],
+   "closed": [],
+   "lo": 4.0,
+   "hi": 14.0,
+   "tuned": 0
+  },
+  "stonyford": {
+   "notes": [],
+   "closed": [],
+   "lo": 3.0,
+   "hi": 18.0,
+   "tuned": 0
+  },
   "penny-pines": {
    "notes": [
     "Forest Service, Penny Pines campground: Site Temporarily Closed. Closed due to evacuation order https://www.fs.usda.gov/r05/mendocino/recreation/penny-pines-campground",
