@@ -1,9 +1,11 @@
 {
- "generated": "2026-12-02T11:20-08:00",
+ "generated": "2026-12-02T17:20-08:00",
  "areas": {
   "carnegie": {
    "notes": [
-    "State Parks: 6 of 14 closed today: Harrison Hill (Trail Maintenance), Seven Trails (Trail Maintenance), Kiln East (Trail Maintenance), Bunkhouse (Trail Maintenance), Kiln West (Trail Maintenance), Road Runner (Trail Maintenance). Updated 12/1/26. https://ohv.parks.ca.gov/?page_id=1172"
+    "State Parks: 6 of 14 closed today: Harrison Hill (Trail Maintenance), Seven Trails (Trail Maintenance), Kiln East (Trail Maintenance), Bunkhouse (Trail Maintenance), Kiln West (Trail Maintenance), Road Runner (Trail Maintenance). Updated 12/1/26. https://ohv.parks.ca.gov/?page_id=1172",
+    "Coming Sat 12/12: Carnegie Holiday Light Parade",
+    "Coming Tue 12/15: Volunteer Trail Maintenance day"
    ],
    "closed": [],
    "lo": 4.0,
@@ -37,9 +39,7 @@
   },
   "penny-pines": {
    "notes": [
-    "Forest Service, Penny Pines campground: Site Temporarily Closed. Closed due to evacuation order https://www.fs.usda.gov/r05/mendocino/recreation/penny-pines-campground",
-    "PARTLY CLOSED (web) through Thu 12/31: OHV Trail 38 closed while repairs settle (Order 08-26-10) https://www.fs.usda.gov/r05/mendocino/alerts/ohv-trail-38-closure-effect",
-    "PARTLY CLOSED (web) through Thu 12/31: OHV Trail 38 closed for repair (Order 08-26-10) https://www.fs.usda.gov/r05/mendocino/alerts/ohv-trail-38-closure-effect"
+    "Forest Service, Penny Pines campground: Site Temporarily Closed. Closed due to evacuation order https://www.fs.usda.gov/r05/mendocino/recreation/penny-pines-campground"
    ],
    "closed": [],
    "lo": 3.0,
