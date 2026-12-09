@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T08:20-08:00",
+ "generated": "2026-12-09T10:20-08:00",
  "areas": {
   "carnegie": {
    "notes": [
@@ -61,9 +61,7 @@
    "tuned": 0
   },
   "pozo": {
-   "notes": [
-    "Forest Service: Site Partially Closed. 11/19/26: Temporarily closed due to weather and public safety until further notice. https://www.fs.usda.gov/r05/lospadres/recreation/pozo-la-panza-ohv-area"
-   ],
+   "notes": [],
    "closed": [],
    "lo": 2.0,
    "hi": 25.0,
