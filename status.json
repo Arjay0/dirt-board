@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:20-08:00",
+ "generated": "2026-12-10T10:20-08:00",
  "areas": {
   "carnegie": {
    "notes": [
@@ -13,7 +13,9 @@
    "tuned": 0
   },
   "hollister": {
-   "notes": [],
+   "notes": [
+    "State Parks: 2 of 3 closed today: Adobe Area (ALL, Rain, TBD), Renz Ranch (ALL, Rain, TBD). https://ohv.parks.ca.gov/?page_id=1179"
+   ],
    "closed": [],
    "lo": 4.0,
    "hi": 14.0,
