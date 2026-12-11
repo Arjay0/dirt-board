@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T05:20-08:00",
+ "generated": "2026-12-11T06:20-08:00",
  "areas": {
   "carnegie": {
    "notes": [
     "State Parks: 4 of 14 closed today: Phase 3 (Trail Maintenance), Los Osos Climb (Trail Maintenance), Seven Trails (Trail Maintenance), Burned Pottery (Trail Maintenance). Updated 12/9/26. https://ohv.parks.ca.gov/?page_id=1172",
     "EVENT Sat 12/12: Holiday Light Parade at Carnegie SVRA; expect crowds or a closed area https://ohv.parks.ca.gov/?page_id=23718",
-    "EVENT Tue 12/15: Volunteer Trail Maintenance, 8am-noon; expect crowds or a closed area https://ohv.parks.ca.gov/?page_id=23718"
+    "EVENT Tue 12/15: Volunteer Trail Maintenance day; expect crowds or a closed area https://ohv.parks.ca.gov/?page_id=23718"
    ],
    "closed": [],
    "lo": 4.0,
@@ -39,8 +39,7 @@
   },
   "penny-pines": {
    "notes": [
-    "PARTLY CLOSED (web) through Thu 12/31: OHV Trail 38 closed while repairs settle (Order 08-26-10) https://www.fs.usda.gov/r05/mendocino/alerts/ohv-trail-38-closure-effect",
-    "PARTLY CLOSED (web): OHV Trail 34 closed for winter until surface firms https://www.fs.usda.gov/r05/mendocino/alerts/trail-34-upper-lake-district-closed"
+    "PARTLY CLOSED (web): OHV Trail 34 closed for winter, Upper Lake https://www.fs.usda.gov/r05/mendocino/alerts/trail-34-upper-lake-district-closed-due-unsafe-conditions"
    ],
    "closed": [],
    "lo": 3.0,
