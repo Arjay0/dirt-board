@@ -1,9 +1,10 @@
 {
- "generated": "2026-12-18T05:20-08:00",
+ "generated": "2026-12-18T06:20-08:00",
  "areas": {
   "carnegie": {
    "notes": [
-    "State Parks: 4 of 14 closed today: Harrison Hill (Trail Maintenance), Bunkhouse (Trail Maintenance), Kiln West (Trail Maintenance), Burned Pottery (Trail Maintenance). Updated 12/15/26. https://ohv.parks.ca.gov/?page_id=1172"
+    "State Parks: 4 of 14 closed today: Harrison Hill (Trail Maintenance), Bunkhouse (Trail Maintenance), Kiln West (Trail Maintenance), Burned Pottery (Trail Maintenance). Updated 12/15/26. https://ohv.parks.ca.gov/?page_id=1172",
+    "Event just ended (Sat 12/12): Holiday Light Parade at Carnegie SVRA; trails are likely cleared"
    ],
    "closed": [],
    "lo": 4.0,
@@ -35,7 +36,7 @@
   },
   "penny-pines": {
    "notes": [
-    "PARTLY CLOSED (web) through Fri 4/30: OHV Trail 34 closed for winter, Upper Lake District https://www.fs.usda.gov/r05/mendocino/alerts/trail-34-upper-lake-district-closed-due-unsafe-conditions"
+    "PARTLY CLOSED (web) through Fri 4/30: OHV Trail 34 closed for winter (Order 08-26-14) https://www.fs.usda.gov/r05/mendocino/alerts/trail-34-upper-lake-district-closed"
    ],
    "closed": [],
    "lo": 3.0,
