@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:20-08:00",
+ "generated": "2026-12-23T16:20-08:00",
  "areas": {
   "carnegie": {
    "notes": [
@@ -15,15 +15,6 @@
   },
   "hollister": {
    "notes": [],
-   "closed": [],
-   "lo": 4.0,
-   "hi": 14.0,
-   "tuned": 0
-  },
-  "metcalf": {
-   "notes": [
-    "No automatic closure check for Metcalf. Before you go, call the trail hotline, (408) 355-2200 then press 39, or look at the Facebook group: https://www.facebook.com/groups/metcalfmotorcyclepark/"
-   ],
    "closed": [],
    "lo": 4.0,
    "hi": 14.0,
