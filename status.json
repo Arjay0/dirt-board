@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:20-08:00",
+ "generated": "2026-12-23T17:20-08:00",
  "areas": {
   "carnegie": {
    "notes": [
@@ -20,6 +20,15 @@
    "hi": 14.0,
    "tuned": 0
   },
+  "metcalf": {
+   "notes": [
+    "No automatic closure check for Metcalf. Before you go, call the trail hotline, (408) 355-2200 then press 39, or look at the Facebook group: https://www.facebook.com/groups/metcalfmotorcyclepark/"
+   ],
+   "closed": [],
+   "lo": 4.0,
+   "hi": 14.0,
+   "tuned": 0
+  },
   "stonyford": {
    "notes": [],
    "closed": [],
@@ -29,8 +38,7 @@
   },
   "penny-pines": {
    "notes": [
-    "Likely wet-weather closure Tue: 2.1\" in a day is forecast and the park's rule closes it at 2\"",
-    "PARTLY CLOSED (web) through Fri 4/30: OHV Trail 34 closed for winter (Order 08-26-14) https://www.fs.usda.gov/r05/mendocino/alerts/trail-34-upper-lake-district-closed"
+    "Likely wet-weather closure Tue: 2.1\" in a day is forecast and the park's rule closes it at 2\""
    ],
    "closed": [],
    "lo": 3.0,
