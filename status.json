@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:20-08:00",
+ "generated": "2026-12-25T05:20-08:00",
  "areas": {
   "carnegie": {
    "notes": [
@@ -7,7 +7,8 @@
     "Likely wet-weather closure Sat: 0.7\" in a day is forecast and the park's rule closes it at 0.5\"",
     "Likely wet-weather closure Sun: 0.7\" in a day is forecast and the park's rule closes it at 0.5\"",
     "Likely wet-weather closure Tue: 0.8\" in a day is forecast and the park's rule closes it at 0.5\"",
-    "Likely wet-weather closure Wed: 1.6\" in a day is forecast and the park's rule closes it at 0.5\""
+    "Likely wet-weather closure Wed: 1.6\" in a day is forecast and the park's rule closes it at 0.5\"",
+    "Likely wet-weather closure Thu: 1.6\" in a day is forecast and the park's rule closes it at 0.5\""
    ],
    "closed": [],
    "lo": 4.0,
@@ -41,8 +42,9 @@
    "notes": [
     "Likely wet-weather closure Sat: 2.1\" in a day is forecast and the park's rule closes it at 2\"",
     "Likely wet-weather closure Sun: 2.1\" in a day is forecast and the park's rule closes it at 2\"",
-    "Likely wet-weather closure Tue: 2.4\" in a day is forecast and the park's rule closes it at 2\"",
-    "Likely wet-weather closure Wed: 2.4\" in a day is forecast and the park's rule closes it at 2\""
+    "Likely wet-weather closure Tue: 2.9\" in a day is forecast and the park's rule closes it at 2\"",
+    "Likely wet-weather closure Wed: 2.9\" in a day is forecast and the park's rule closes it at 2\"",
+    "Likely wet-weather closure Thu: 2.2\" in a day is forecast and the park's rule closes it at 2\""
    ],
    "closed": [],
    "lo": 3.0,
