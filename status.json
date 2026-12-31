@@ -1,13 +1,11 @@
 {
- "generated": "2026-12-30T21:20-08:00",
+ "generated": "2026-12-31T05:20-08:00",
  "areas": {
   "carnegie": {
    "notes": [
     "State Parks: 5 of 14 closed today: Phase 3 (Trail Maintenance), Los Osos Climb (Trail Maintenance), Seven Trails (Trail Maintenance), SRI Loop (Trail Maintenance), Burned Pottery (Trail Maintenance). Updated 12/29/26. https://ohv.parks.ca.gov/?page_id=1172",
-    "Likely wet-weather closure Wed: 0.9\" in a day is forecast and the park's rule closes it at 0.5\"",
-    "Likely wet-weather closure Thu: 0.9\" in a day is forecast and the park's rule closes it at 0.5\"",
-    "Likely wet-weather closure Sun: 0.6\" in a day is forecast and the park's rule closes it at 0.5\"",
-    "Likely wet-weather closure Mon: 0.6\" in a day is forecast and the park's rule closes it at 0.5\""
+    "Likely wet-weather closure Sun: 0.5\" in a day is forecast and the park's rule closes it at 0.5\"",
+    "Likely wet-weather closure Mon: 0.5\" in a day is forecast and the park's rule closes it at 0.5\""
    ],
    "closed": [],
    "lo": 4.0,
@@ -17,14 +15,12 @@
   "hollister": {
    "notes": [
     "State Parks: 2 of 3 closed today: Adobe Area, Renz Ranch. https://ohv.parks.ca.gov/?page_id=1179",
-    "State Parks: could not be read just now, so a closure may be missing. Check it: https://ohv.parks.ca.gov/?page_id=1179",
     "EVENT Sat 1/2: HHORA Mad Hatter Rummy Run and Field Events; expect crowds or a closed area https://www.hhora.org/"
    ],
    "closed": [],
    "lo": 4.0,
    "hi": 14.0,
-   "tuned": 0,
-   "unread_since": "2026-12-30T21:20-08:00"
+   "tuned": 0
   },
   "metcalf": {
    "notes": [
@@ -46,6 +42,8 @@
   },
   "penny-pines": {
    "notes": [
+    "Likely wet-weather closure Tue: 2.1\" in a day is forecast and the park's rule closes it at 2\"",
+    "Likely wet-weather closure Wed: 2.1\" in a day is forecast and the park's rule closes it at 2\"",
     "CLOSED (web): Wet-weather closure of all Upper Lake District OHV trails"
    ],
    "closed": [],
