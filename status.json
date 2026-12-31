@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:20-08:00",
+ "generated": "2026-12-30T17:20-08:00",
  "areas": {
   "carnegie": {
    "notes": [
@@ -16,7 +16,8 @@
   },
   "hollister": {
    "notes": [
-    "State Parks: 2 of 3 closed today: Adobe Area, Renz Ranch. https://ohv.parks.ca.gov/?page_id=1179"
+    "State Parks: 2 of 3 closed today: Adobe Area, Renz Ranch. https://ohv.parks.ca.gov/?page_id=1179",
+    "EVENT Sat 1/2: HHORA Mad Hatter Rummy Run and Field Events; expect crowds or a closed area https://www.hhora.org/"
    ],
    "closed": [],
    "lo": 4.0,
@@ -33,14 +34,18 @@
    "tuned": 0
   },
   "stonyford": {
-   "notes": [],
+   "notes": [
+    "CLOSED (web): Wet-weather closure of all Grindstone District OHV trails"
+   ],
    "closed": [],
    "lo": 3.0,
    "hi": 18.0,
    "tuned": 0
   },
   "penny-pines": {
-   "notes": [],
+   "notes": [
+    "CLOSED (web): Wet-weather closure of all Upper Lake District OHV trails"
+   ],
    "closed": [],
    "lo": 3.0,
    "hi": 18.0,
