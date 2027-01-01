@@ -1,11 +1,12 @@
 {
- "generated": "2027-01-01T05:20-08:00",
+ "generated": "2027-01-01T06:20-08:00",
  "areas": {
   "carnegie": {
    "notes": [
     "State Parks: 5 of 14 closed today: Phase 3 (Trail Maintenance), Los Osos Climb (Trail Maintenance), Seven Trails (Trail Maintenance), SRI Loop (Trail Maintenance), Burned Pottery (Trail Maintenance). Updated 12/29/26. https://ohv.parks.ca.gov/?page_id=1172",
     "Likely wet-weather closure Sun: 0.6\" in a day is forecast and the park's rule closes it at 0.5\"",
-    "Likely wet-weather closure Mon: 0.6\" in a day is forecast and the park's rule closes it at 0.5\""
+    "Likely wet-weather closure Mon: 0.6\" in a day is forecast and the park's rule closes it at 0.5\"",
+    "EVENT Fri 1/1: Free New Year group ride on Pottery Loop; expect crowds or a closed area"
    ],
    "closed": [],
    "lo": 4.0,
@@ -33,7 +34,19 @@
   },
   "stonyford": {
    "notes": [
-    "CLOSED (web): Wet-weather closure of all Grindstone District OHV trails"
+    "CLOSED (web): Wet-weather closure of all OHV trails, Grindstone district https://www.lakeconews.com/en/85994-mendocino-national-forest-ohv-trail-system-closed-due-to-wet-weather"
+   ],
+   "closed": [],
+   "lo": 3.0,
+   "hi": 18.0,
+   "tuned": 0
+  },
+  "penny-pines": {
+   "notes": [
+    "Likely wet-weather closure Tue: 3.2\" in a day is forecast and the park's rule closes it at 2\"",
+    "Likely wet-weather closure Wed: 3.2\" in a day is forecast and the park's rule closes it at 2\"",
+    "Likely wet-weather closure Thu: 2.8\" in a day is forecast and the park's rule closes it at 2\"",
+    "CLOSED (web): Wet-weather closure of all OHV trails, Upper Lake district https://www.lakeconews.com/en/85994-mendocino-national-forest-ohv-trail-system-closed-due-to-wet-weather"
    ],
    "closed": [],
    "lo": 3.0,
@@ -74,19 +87,6 @@
    "lo": 1.5,
    "hi": 40.0,
    "tuned": 0
-  },
-  "penny-pines": {
-   "notes": [
-    "Likely wet-weather closure Thu: 2.7\" in a day is forecast and the park's rule closes it at 2\"",
-    "Likely wet-weather closure Tue: 2.7\" in a day is forecast and the park's rule closes it at 2\"",
-    "Likely wet-weather closure Wed: 2.7\" in a day is forecast and the park's rule closes it at 2\"",
-    "CLOSED (web): Wet-weather closure of all Upper Lake District OHV trails"
-   ],
-   "closed": [],
-   "lo": 3.0,
-   "hi": 18.0,
-   "tuned": 0,
-   "unread_since": "2027-01-01T05:20-08:00"
   }
  }
 }
